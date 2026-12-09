@@ -1,0 +1,79 @@
+{
+  "notebook": "03_selecao_de_variaveis.ipynb",
+  "modelo": "Ridge",
+  "alpha": 0.1,
+  "janela_minutos": 5,
+  "alvo": "nivel_interface_pct",
+  "conjuntos_avaliados": {
+    "M1 - Completo": [
+      "pressao_kpa",
+      "nivel_oleo_m",
+      "dp_inferior_kpa",
+      "dp_superior_kpa",
+      "temperatura_k",
+      "vazao_agua_entrada_m3_h",
+      "vazao_oleo_entrada_m3_h",
+      "vazao_gas_entrada_m3_h",
+      "valvula_agua_pct",
+      "valvula_oleo_pct",
+      "valvula_gas_pct"
+    ],
+    "M2 - Hidrostatico minimo": [
+      "dp_inferior_kpa",
+      "dp_superior_kpa",
+      "nivel_oleo_m"
+    ],
+    "M3 - Hidrostatico + pressao": [
+      "dp_inferior_kpa",
+      "dp_superior_kpa",
+      "nivel_oleo_m",
+      "pressao_kpa"
+    ],
+    "M4 - Sem vazoes": [
+      "pressao_kpa",
+      "nivel_oleo_m",
+      "dp_inferior_kpa",
+      "dp_superior_kpa",
+      "temperatura_k",
+      "valvula_agua_pct",
+      "valvula_oleo_pct",
+      "valvula_gas_pct"
+    ]
+  },
+  "conjunto_escolhido": "M2 - Hidrostatico minimo",
+  "simplificacao_aceita": true,
+  "entradas_modelo_final": [
+    "dp_inferior_kpa",
+    "dp_superior_kpa",
+    "nivel_oleo_m"
+  ],
+  "criterios": {
+    "aumento_MAE_rel_max_pct": 20.0,
+    "aumento_MAE_abs_max_pp": 0.1,
+    "P95_max_pp": 1.0,
+    "vies_abs_max_pp": 0.25
+  },
+  "metricas_teste": [
+    {
+      "configuracao": "M1 - Completo",
+      "n_variaveis": 11,
+      "MAE_pp": 0.2508215086040303,
+      "RMSE_pp": 0.30336179384072337,
+      "R2": 0.9572863771806355,
+      "Vies_pp": 0.017361913966725685,
+      "P95_pp": 0.5648564937316323,
+      "Dentro_2pp_pct": 100.0
+    },
+    {
+      "configuracao": "M2 - Hidrostatico minimo",
+      "n_variaveis": 3,
+      "MAE_pp": 0.35422109164378085,
+      "RMSE_pp": 0.4303074269161842,
+      "R2": 0.9140586196968651,
+      "Vies_pp": 0.008585947926393053,
+      "P95_pp": 0.8267744626529279,
+      "Dentro_2pp_pct": 100.0
+    }
+  ],
+  "observacao": "O nível da interface foi utilizado apenas como alvo."
+}

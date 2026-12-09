@@ -1,0 +1,101 @@
+{
+  "notebook": "02_modelos_dinamicos_lstm_tcn.ipynb",
+  "janela_minutos": 5,
+  "entradas": [
+    "pressao_kpa",
+    "nivel_oleo_m",
+    "dp_inferior_kpa",
+    "dp_superior_kpa",
+    "temperatura_k",
+    "vazao_agua_entrada_m3_h",
+    "vazao_oleo_entrada_m3_h",
+    "vazao_gas_entrada_m3_h",
+    "valvula_agua_pct",
+    "valvula_oleo_pct",
+    "valvula_gas_pct"
+  ],
+  "alvo": "nivel_interface_pct",
+  "melhor_modelo_temporal": "Ridge janela 5 min",
+  "melhores_execucoes_redes": [
+    {
+      "modelo": "TCN",
+      "seed": 45,
+      "melhor_epoca": 2,
+      "epocas_executadas": 17,
+      "Treino_s": 6.083108699996956,
+      "MAE_pp": 2.585758500180002,
+      "RMSE_pp": 3.517725242969801,
+      "R2": 0.11129509153516748,
+      "Vies_pp": -1.830116886203572,
+      "P95_pp": 8.640146255493164,
+      "Erro_max_pp": 11.042228698730469,
+      "Dentro_2pp_pct": 44.49152542372881,
+      "Correlacao": 0.5958711199798538,
+      "Inferencia_ms_amostra": 1.1526169490919576
+    },
+    {
+      "modelo": "LSTM",
+      "seed": 44,
+      "melhor_epoca": 1,
+      "epocas_executadas": 16,
+      "Treino_s": 4.412770399998408,
+      "MAE_pp": 2.9744288234387413,
+      "RMSE_pp": 3.950288151334785,
+      "R2": -0.12070497698496219,
+      "Vies_pp": -1.1069252854686673,
+      "P95_pp": 8.999799728393555,
+      "Erro_max_pp": 10.972373962402344,
+      "Dentro_2pp_pct": 43.22033898305085,
+      "Correlacao": 0.2396692175870319,
+      "Inferencia_ms_amostra": 1.1205186440177277
+    }
+  ],
+  "metricas_teste": [
+    {
+      "modelo": "Ridge janela 5 min",
+      "seed": 42,
+      "epocas": NaN,
+      "Treino_s": 0.002012699987972155,
+      "MAE_pp": 0.25438722513489803,
+      "RMSE_pp": 0.3076095211823838,
+      "R2": 0.9560818216706298,
+      "Vies_pp": 0.011412669036347987,
+      "P95_pp": 0.5646553039550781,
+      "Erro_max_pp": 0.83843994140625,
+      "Dentro_2pp_pct": 100.0,
+      "Correlacao": 0.9782434452496784,
+      "Inferencia_ms_amostra": 0.0013682203982972492
+    },
+    {
+      "modelo": "TCN",
+      "seed": 45,
+      "epocas": 2.0,
+      "Treino_s": 1.8965193000040017,
+      "MAE_pp": 3.471116858013606,
+      "RMSE_pp": 4.252189959779197,
+      "R2": -7.3920890933216565,
+      "Vies_pp": -2.8590720225188693,
+      "P95_pp": 6.237703323364258,
+      "Erro_max_pp": 6.3458404541015625,
+      "Dentro_2pp_pct": 44.91525423728814,
+      "Correlacao": 0.43319198430852685,
+      "Inferencia_ms_amostra": 0.9605949151406649
+    },
+    {
+      "modelo": "LSTM",
+      "seed": 44,
+      "epocas": 1.0,
+      "Treino_s": 1.345204899989767,
+      "MAE_pp": 3.6829621913069386,
+      "RMSE_pp": 3.9673276427877395,
+      "R2": -6.305347966963833,
+      "Vies_pp": -2.8139531410346597,
+      "P95_pp": 5.315450668334961,
+      "Erro_max_pp": 8.086311340332031,
+      "Dentro_2pp_pct": 19.915254237288135,
+      "Correlacao": 0.044742905808178156,
+      "Inferencia_ms_amostra": 1.0469042373203545
+    }
+  ],
+  "observacao": "Nenhum valor atual ou histórico da interface foi usado como entrada."
+}

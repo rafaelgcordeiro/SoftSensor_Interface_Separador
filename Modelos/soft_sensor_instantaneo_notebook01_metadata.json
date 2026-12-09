@@ -1,0 +1,41 @@
+{
+  "notebook": "01_modelos_instantaneos_enxuto.ipynb",
+  "modelo": "Ridge",
+  "hiperparametros": {
+    "alpha": 0.1
+  },
+  "alvo": "nivel_interface_pct",
+  "entradas": [
+    "pressao_kpa",
+    "nivel_oleo_m",
+    "dp_inferior_kpa",
+    "dp_superior_kpa",
+    "temperatura_k",
+    "vazao_agua_entrada_m3_h",
+    "vazao_oleo_entrada_m3_h",
+    "vazao_gas_entrada_m3_h",
+    "valvula_agua_pct",
+    "valvula_oleo_pct",
+    "valvula_gas_pct"
+  ],
+  "seed": 42,
+  "metricas_validacao": {
+    "tempo_treino_s": 0.004742999997688457,
+    "MAE_pp": 0.4214296688976802,
+    "RMSE_pp": 0.5218420111182046,
+    "R2": 0.9801192804703881,
+    "Vies_pp": -0.1753867795463383,
+    "P95_pp": 0.9811904085352592,
+    "Dentro_2pp_pct": 100.0
+  },
+  "metricas_teste": {
+    "tempo_treino_s": 0.004527500015683472,
+    "MAE_pp": 0.4001316635067604,
+    "RMSE_pp": 0.49634434872978733,
+    "R2": 0.8853803071696853,
+    "Vies_pp": 0.019420772073602717,
+    "P95_pp": 0.9170324030870706,
+    "Dentro_2pp_pct": 100.0
+  },
+  "observacao": "A interface foi usada somente como alvo, nunca como entrada."
+}

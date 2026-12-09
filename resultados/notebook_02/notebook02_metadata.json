@@ -1,0 +1,62 @@
+{
+  "notebook": "02_modelos_temporais.ipynb",
+  "janela_minutos": 5,
+  "seed": 42,
+  "entradas": [
+    "pressao_kpa",
+    "nivel_oleo_m",
+    "dp_inferior_kpa",
+    "dp_superior_kpa",
+    "temperatura_k",
+    "vazao_agua_entrada_m3_h",
+    "vazao_oleo_entrada_m3_h",
+    "vazao_gas_entrada_m3_h",
+    "valvula_agua_pct",
+    "valvula_oleo_pct",
+    "valvula_gas_pct"
+  ],
+  "alvo": "nivel_interface_pct",
+  "modelo_instantaneo": "Ridge",
+  "epoca_lstm": 1,
+  "epoca_tcn": 1,
+  "melhor_modelo": "Ridge janela 5 min",
+  "resultados_teste": [
+    {
+      "modelo": "Ridge janela 5 min",
+      "MAE_pp": 0.2508356126688294,
+      "RMSE_pp": 0.3033482913054441,
+      "R2": 0.9572901666902545,
+      "Vies_pp": 0.017381700418763243,
+      "P95_pp": 0.5647850036621094,
+      "Dentro_2pp_pct": 100.0
+    },
+    {
+      "modelo": "Ridge instantâneo",
+      "MAE_pp": 0.4016957235710543,
+      "RMSE_pp": 0.4987050339491053,
+      "R2": 0.8845663908604597,
+      "Vies_pp": 0.019594479325384686,
+      "P95_pp": 0.9217313981140443,
+      "Dentro_2pp_pct": 100.0
+    },
+    {
+      "modelo": "TCN janela 5 min",
+      "MAE_pp": 3.1961531881558694,
+      "RMSE_pp": 3.4830010093564825,
+      "R2": -4.63056493099605,
+      "Vies_pp": -3.1163612947625627,
+      "P95_pp": 4.705890655517578,
+      "Dentro_2pp_pct": 19.491525423728813
+    },
+    {
+      "modelo": "LSTM janela 5 min",
+      "MAE_pp": 6.146079014923613,
+      "RMSE_pp": 6.756657158547015,
+      "R2": -20.188906086253272,
+      "Vies_pp": -6.105346065456584,
+      "P95_pp": 9.692586898803711,
+      "Dentro_2pp_pct": 16.52542372881356
+    }
+  ],
+  "observacao": "A interface foi usada somente como alvo."
+}
