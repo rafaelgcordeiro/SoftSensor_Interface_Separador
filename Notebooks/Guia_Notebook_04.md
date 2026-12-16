@@ -4,12 +4,6 @@
 
 **Papel:** demonstrar a inferência do modelo final em fonte sintética de 10 segundos. **Entrada:** CSV original e artefatos do Notebook 03. **Saída:** gráficos e métricas de acompanhamento.
 
-## Como usar este guia
-
-Leia o tópico correspondente antes de executar a célula e volte a ele para interpretar a saída. A numeração abaixo acompanha **a ordem das células do arquivo entregue**, incluindo células Markdown e de código. Se você acrescentou células localmente (matriz de correlação ou gráficos extras), a numeração do seu arquivo pode mudar.
-
-> **Escopo acadêmico:** a base é sintética e os resultados não comprovam aptidão para operação industrial.
-
 ## Explicação célula a célula
 
 ### Célula 01 — Objetivo (Texto)

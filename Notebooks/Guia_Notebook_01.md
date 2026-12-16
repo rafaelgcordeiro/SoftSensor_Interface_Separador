@@ -4,12 +4,6 @@
 
 **Papel:** estabelecer baselines e escolher a família instantânea. **Entrada:** CSV transformado (1 min). **Saídas:** tabela de métricas, modelo Joblib e JSON.
 
-## Como usar este guia
-
-Leia o tópico correspondente antes de executar a célula e volte a ele para interpretar a saída. A numeração abaixo acompanha **a ordem das células do arquivo entregue**, incluindo células Markdown e de código. Se você acrescentou células localmente (matriz de correlação ou gráficos extras), a numeração do seu arquivo pode mudar.
-
-> **Escopo acadêmico:** a base é sintética e os resultados não comprovam aptidão para operação industrial.
-
 ## Explicação célula a célula
 
 ### Célula 01 — Propósito e desenho experimental (Texto)
