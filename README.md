@@ -150,21 +150,6 @@ Os diretórios `modelos/` e `resultados/` podem ser criados automaticamente dura
 
 ### 7.1 Preparar o ambiente
 
-Ambiente utilizado durante o desenvolvimento: **Windows, VS Code, Miniforge/Conda**, com ambiente Conda denominado `ciencia_dados`.
-
-No terminal PowerShell, a partir da pasta do projeto:
-
-```powershell
-conda activate ciencia_dados
-python --version
-```
-
-Instale as dependências, caso ainda não estejam disponíveis:
-
-```powershell
-python -m pip install -r requirements.txt
-```
-
 O projeto utiliza principalmente `numpy`, `pandas`, `matplotlib`, `seaborn`, `scikit-learn`, `joblib`, `openpyxl`, `tensorflow` e `ipykernel`. O arquivo `requirements.txt` deve registrar versões compatíveis com o ambiente usado na execução final.
 
 ### 7.2 Gerar ou transformar a base (opcional)
@@ -223,4 +208,4 @@ SONG, Shangfei et al. **Dynamic Simulator for Three-Phase Gravity Separators in 
 
 ---
 
-**Uso acadêmico:** material preparado para avaliação do Projeto Integrador da especialização em Ciência de Dados. A publicação do repositório não implica validação industrial ou recomendação de uso operacional.
+**Uso acadêmico:** material preparado para avaliação do Projeto Integrador da especialização em Ciência de Dados da UTFPR Dois Vizinhos. A publicação do repositório não implica validação industrial ou recomendação de uso operacional.
