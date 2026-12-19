@@ -160,7 +160,7 @@ Os scripts devem utilizar caminhos relativos à raiz do projeto. O primeiro gera
 
 ### 7.3 Executar os notebooks
 
-Abra a pasta do projeto no VS Code, selecione o kernel do ambiente `ciencia_dados` e execute, nesta ordem:
+Execute, nesta ordem:
 
 1. `notebooks/01_modelos_instantaneos.ipynb`
 2. `notebooks/02_modelos_temporais.ipynb`
