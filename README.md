@@ -188,7 +188,18 @@ Como continuidade, propõe-se obter dados reais, selecionar períodos com refer�
 
 ## 9. Referência
 
-SONG, Shangfei et al. **Dynamic Simulator for Three-Phase Gravity Separators in Oil Production Facilities**. *ACS Omega*, v. 8, p. 6078–6089, 2023. DOI: [10.1021/acsomega.2c08267](https://doi.org/10.1021/acsomega.2c08267).
+## 9. Referências
+
+- **GÉRON, Aurélien.** *Mãos à obra: aprendizado de máquina com Scikit-Learn, Keras & TensorFlow: conceitos, ferramentas e técnicas para a construção de sistemas inteligentes.* 2. ed. Rio de Janeiro: Alta Books, 2025. 640 p.
+
+- **KADLEC, P.; GABRYS, B.; STRANDT, S.** Data-driven soft sensors in the process industry. *Computers & Chemical Engineering*, v. 33, n. 4, p. 795–814, 2009. DOI: [10.1016/j.compchemeng.2008.12.012](https://doi.org).
+
+- **LAWRENCE, N. P. et al.** Machine learning for industrial sensing and control: A survey and practical perspective. *Control Engineering Practice*, v. 145, art. 105841, 2024. DOI: [10.1016/j.conengprac.2024.105841](https://doi.org).
+
+- **PAVAN, C. et al.** Impact of noise on machine learning models for simultaneously predicting water and oil levels using optical fiber sensors. *Optics & Laser Technology*, 2025. DOI: [10.1016/j.optlastec.2025.113056](https://doi.org).
+
+- **SONG, S. et al.** Dynamic Simulator for Three-Phase Gravity Separators in Oil Production Facilities. *ACS Omega*, v. 8, n. 6, p. 6078–6089, 2023. DOI: [10.1021/acsomega.2c08267](https://doi.org).
+
 
 ---
 
