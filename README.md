@@ -89,7 +89,7 @@ A escolha do subconjunto é feita na **validação**, usando critérios acadêmi
 
 ## 5. Principais resultados
 
-Os resultados abaixo foram obtidos nos experimentos compartilhados durante o desenvolvimento. **Antes da entrega, conferir os valores com a última execução dos notebooks do repositório.** MAE, RMSE e P95 estão em **pontos percentuais (p.p.)**.
+Os resultados abaixo foram obtidos nos experimentos compartilhados durante o desenvolvimento. 
 
 ### 5.1 Comparação instantânea e temporal
 
@@ -134,11 +134,6 @@ SoftSensor_Interface_Separador/
 │   └── 04_simulacao_operacional.ipynb
 ├── modelos/                 # Artefatos gerados pelos notebooks
 ├── resultados/              # Tabelas e previsões geradas
-├── documentacao/
-│   ├── GUIA_Notebook_01.md
-│   ├── GUIA_Notebook_02.md
-│   ├── GUIA_Notebook_03.md
-│   └── GUIA_Notebook_04.md
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -181,18 +176,7 @@ Abra a pasta do projeto no VS Code, selecione o kernel do ambiente `ciencia_dado
 
 As figuras são exibidas nos notebooks. Nem todas são exportadas automaticamente como imagens.
 
-## 8. Documentação para estudo
-
-Os guias em `documentacao/` explicam cada notebook por células e tópicos, incluindo funções, loops, métricas, decisões metodológicas e perguntas que podem surgir na apresentação:
-
-- [`Guia do Notebook 01`](documentacao/GUIA_Notebook_01.md)
-- [`Guia do Notebook 02`](documentacao/GUIA_Notebook_02.md)
-- [`Guia do Notebook 03`](documentacao/GUIA_Notebook_03.md)
-- [`Guia do Notebook 04`](documentacao/GUIA_Notebook_04.md)
-
-O README apresenta o projeto como um todo; os notebooks registram a execução; os guias detalham o código; e o artigo acadêmico reúne fundamentação, metodologia, resultados e discussão.
-
-## 9. Limitações e trabalhos futuros
+## 8. Limitações e trabalhos futuros
 
 - **Dados sintéticos:** o gerador não representa um separador industrial identificado e validado.
 - **Cobertura limitada:** apenas 24 horas e cenários operacionais predefinidos.
@@ -202,7 +186,7 @@ O README apresenta o projeto como um todo; os notebooks registram a execução; 
 
 Como continuidade, propõe-se obter dados reais, selecionar períodos com referência confiável, avaliar falhas e deriva de sensores, realizar operação em modo sombra e estudar uma abordagem híbrida com balanço de massa e vazões de entrada e saída.
 
-## 10. Referência
+## 9. Referência
 
 SONG, Shangfei et al. **Dynamic Simulator for Three-Phase Gravity Separators in Oil Production Facilities**. *ACS Omega*, v. 8, p. 6078–6089, 2023. DOI: [10.1021/acsomega.2c08267](https://doi.org/10.1021/acsomega.2c08267).
 
